@@ -1,0 +1,38 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║   CODE RUSHERS — Python Requirements                        ║
+# ║   Install: pip install -r requirements.txt                  ║
+# ╚══════════════════════════════════════════════════════════════╝
+
+# ─── WEB FRAMEWORK ───────────────────────────────────────────
+flask==3.0.0
+flask-cors==4.0.0
+
+# ─── DATA SCIENCE / ML ────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.0
+scikit-learn==1.4.0
+statsmodels==0.14.1
+
+# ─── DATABASE ─────────────────────────────────────────────────
+# SQLite is built into Python — no install needed for dev
+# For production PostgreSQL:
+# psycopg2-binary==2.9.9
+# sqlalchemy==2.0.25
+
+# ─── AI / API ─────────────────────────────────────────────────
+anthropic==0.21.3        # Official Anthropic Python SDK
+requests==2.31.0         # HTTP requests
+python-dotenv==1.0.0     # Load .env config
+
+# ─── UTILITIES ────────────────────────────────────────────────
+python-dateutil==2.8.2
+pydantic==2.5.3          # Data validation
+typing-extensions==4.9.0
+
+# ─── TESTING ──────────────────────────────────────────────────
+pytest==7.4.4
+pytest-cov==4.1.0
+
+# ─── DEV TOOLS ────────────────────────────────────────────────
+black==23.12.1           # Code formatter
+flake8==7.0.0            # Linter
